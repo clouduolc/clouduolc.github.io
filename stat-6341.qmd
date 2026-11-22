@@ -51,3 +51,8 @@ The lecture notes evolve during the semester. <span style="color: red;">It only 
 | Nov 9 |    Conjugate function (same slide as 11/4) ; Proximal mapping (slide)  |
 | Nov 11 |     Gaussian mixture model  (slide) ; EM algorithm (slide)  |
 | Nov 16 |     Gaussian mixture model   ; EM algorithm   |
+| Nov 18 |  Final Project presentation: Flow Matching and Diffusion models | 
+| Nov 30 |  Final Project presentation: Flow Matching and Diffusion models | 
+| Dec 2 |  Final Project presentation: Flow Matching and Diffusion models | 
+| Dec 7 |  Final Project presentation: Flow Matching and Diffusion models | 
+| Dec 9 |  Final Project presentation: Flow Matching and Diffusion models |

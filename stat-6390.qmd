@@ -68,4 +68,9 @@ The lecture notes evolve during the semester.
 | Nov 4 |  Covariance matrix estimation (Sec 6.3) [Scribed lecture notes](files/stat_6390_fall_2026/lectures/lec21.pdf)   | 
 | Nov 9 |  Matrix analysis (Sec 6.4.1) and tail conditions for random matrices (Sec 6.4.2) [Scribed lecture notes](files/stat_6390_fall_2026/lectures/lec22.pdf)   | 
 | Nov 11 |  Tail bounds for random matrices (Section 6.4.2-6.4.4) [Scribed lecture notes](files/stat_6390_fall_2026/lectures/lec23.pdf)  | 
-| Nov 16 |  Sparse Covariance matrix estimation (Section 6.5)   | 
+| Nov 16 |  Sparse Covariance matrix estimation (Section 6.5) [Scribed lecture notes](files/stat_6390_fall_2026/lectures/lec24.pdf)  | 
+| Nov 18 |  Final Project presentation: Empirical Bayes | 
+| Nov 30 |  Final Project presentation: Generative Models | 
+| Dec 2 |  Final Project presentation: NPMLE | 
+| Dec 7 |  Final Project presentation: Watermarking | 
+| Dec 9 |  Final Project presentation: Lean |
