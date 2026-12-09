@@ -4,15 +4,17 @@ title: "Research"
 
 ## Publications
 
+^\*^: equal contribution; ^†^: correspondence; [underline]{.underline}: student author.
+
 ::: {.publication-list}
 2026
 : XuanLong Nguyen, Yun Wei. [Optimal transport based theory for latent structured models](http://arxiv.org/abs/2601.11465). *Statistical Science*, accepted.
 
 2026
-: Yilei Zhang, Yun Wei, Aritra Guha, XuanLong Nguyen. [A Bayesian approach to learning mixtures of nonparametric components](https://arxiv.org/abs/2512.12988). Submitted.
+: [Yilei Zhang]{.underline}, Yun Wei^†^, Aritra Guha, XuanLong Nguyen^†^. [A Bayesian approach to learning mixtures of nonparametric components](https://arxiv.org/abs/2512.12988). Submitted.
 
 2026
-: Yuliang Xu, Yun Wei, Li Ma. [Observation-level Evaluation of Generative Models via the Relative
+: Yuliang Xu^\*^, Yun Wei^\*^, Li Ma. [Observation-level Evaluation of Generative Models via the Relative
 Density Ratio](https://arxiv.org/abs/2510.25507). Submitted.
 
 2025
