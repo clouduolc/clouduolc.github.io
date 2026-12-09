@@ -4,7 +4,7 @@ title: "News"
 
 - **Dec 2026.** An updated version of "Distributional Evaluation of Generative Models via Relative Density Ratio"
 is available online. It is now with a new title: [Observation-level Evaluation of Generative Models via the Relative
-Density Ratio](https://arxiv.org/abs/2304.10052) 
+Density Ratio](https://arxiv.org/abs/2510.25507)
 - **Nov 2026.** I gave a talk at SLDS 2026 in New York city.
 - **Oct 2026.** I attended a IMSI workshop on generative models.
 - **Sep 2026.** Zijiang joined the team.
