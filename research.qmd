@@ -18,7 +18,7 @@ title: "Research"
 Density Ratio](https://arxiv.org/abs/2510.25507). Submitted.
 
 2025
-: Lin Zhou, Qianyun Wang, Yun Wei, Jingjing Wang. [Large Deviations for Sequential Tests of Statistical Sequence Matching](https://arxiv.org/abs/2506.03976). Submitted.
+: Lin Zhou, Qianyun Wang, Yun Wei^†^, Jingjing Wang. [Large Deviations for Sequential Tests of Statistical Sequence Matching](https://arxiv.org/abs/2506.03976). Submitted.
 
 2023
 : Yun Wei, Sayan Mukherjee, XuanLong Nguyen. [Minimum Phi-distance estimators for finite mixing measures](https://arxiv.org/abs/2304.10052). Submitted.
