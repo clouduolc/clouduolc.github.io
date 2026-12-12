@@ -12,27 +12,45 @@ I welcome students interested in statistics, optimization, machine learning, and
 
 ## PhD students
 
+:::: {.team-profile}
+::: {.team-profile-bio}
 ### [Hyeonduk Sim](https://math.utdallas.edu/grad_students/sim-hyeonduk/)
 
 PhD student, Data Science and Statistics, UT Dallas. Working with me since September 2025.
+:::
+::::
 
+:::: {.team-profile}
+![](files/student_photos/zijiang.png){.team-portrait fig-alt="Portrait of Zijiang Yang" width=800 height=800}
+
+::: {.team-profile-bio}
 ### [Zijiang Yang](https://math.utdallas.edu/grad_students/Yang-zijiang/)
 
 PhD student, Data Science and Statistics, UT Dallas. Working with me since Jan 2026.
+:::
+::::
 
 ### You?
 
 ## Alumni
 
+:::: {.team-profile}
+::: {.team-profile-bio}
 ### [Yilei Zhang](https://lsa.umich.edu/stats/people/phd-students/yileizh.html)
 
 PhD in Statistics, University of Michigan. Co-mentored with XuanLong Nguyen starting in 2023. Researched nonparametric mixture models and Bayesian statistics.
 
 First position after graduation: postdoctoral researcher at the University of Michigan's Kellogg Eye Center.
+:::
+::::
 
+:::: {.team-profile}
+::: {.team-profile-bio}
 ### Renzhi Liang
 
 Master's, University of Bonn. Worked with me from August 2025 to April 2026.
+:::
+::::
 
 ## Prospective students
 

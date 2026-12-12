@@ -107,6 +107,39 @@ body.quarto-light {
   line-height: 1.6;
 }
 
+.team-profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.team-profile > p {
+  flex: 0 0 min(9.5rem, 100%);
+  margin: 0;
+}
+
+.team-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+
+.team-profile-bio {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.team-profile-bio > :last-child {
+  margin-bottom: 0;
+}
+
 .news-callout { max-width: 590px; background: var(--callout); border-left: 3px solid #4c9bcc; padding: 11px 12px; font-size: 13px; line-height: 1.55; margin-bottom: 16px; }
 .reference-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 38px; width: 100%; max-width: 850px; }
 .reference-cards > .interest-card { background: var(--warm); border: 1px solid #e7e4df; border-radius: 14px; box-shadow: 0 3px 8px rgba(37, 52, 50, .08); padding: 16px 20px 19px; }
