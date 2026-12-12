@@ -1,16 +1,16 @@
 ---
 title: "Students"
+header-includes: |
+  <style>
+  #quarto-document-content #alumni {
+    padding-top: 1.5rem;
+  }
+  </style>
 ---
 
 I welcome students interested in statistics, optimization, machine learning, and their mathematical foundations.
 
 ## PhD students
-
-### [Yilei Zhang](https://lsa.umich.edu/stats/people/phd-students/yileizh.html)
-
-PhD student, Statistics, University of Michigan. Co-mentored with XuanLong Nguyen since 2023; works on nonparametric mixture models and Bayesian statistics. 
-
-First position after graduation: Postdoctoral Researcher at Kellogg Eye Center, the University of Michigan.
 
 ### [Hyeonduk Sim](https://math.utdallas.edu/grad_students/sim-hyeonduk/)
 
@@ -20,18 +20,19 @@ PhD student, Data Science and Statistics, UT Dallas. Working with me since Septe
 
 PhD student, Data Science and Statistics, UT Dallas. Working with me since Jan 2026.
 
-
-
 ### You?
 
+## Alumni
 
+### [Yilei Zhang](https://lsa.umich.edu/stats/people/phd-students/yileizh.html)
 
+PhD in Statistics, University of Michigan. Co-mentored with XuanLong Nguyen starting in 2023. Researched nonparametric mixture models and Bayesian statistics.
 
-## Master's students
+First position after graduation: postdoctoral researcher at the University of Michigan's Kellogg Eye Center.
 
 ### Renzhi Liang
 
-Master's student, University of Bonn. August 2025-April 2026.
+Master's, University of Bonn. Worked with me from August 2025 to April 2026.
 
 ## Prospective students
 
