@@ -11,14 +11,14 @@ title: "Research"
 : XuanLong Nguyen, Yun Wei. [Optimal transport based theory for latent structured models](http://arxiv.org/abs/2601.11465). *Statistical Science*, accepted.
 
 2026
-: [Yilei Zhang]{.underline}, Yun Wei^†^, Aritra Guha, XuanLong Nguyen^†^. [A Bayesian approach to learning mixtures of nonparametric components](https://arxiv.org/abs/2512.12988). Submitted.
+: [Yilei Zhang]{.underline}, Yun Wei^†^, Aritra Guha, XuanLong Nguyen^†^. [A Bayesian approach to learning mixtures of nonparametric components](https://arxiv.org/abs/2512.12988). Under major revision at JASA.
 
 2026
 : Yuliang Xu^\*^, Yun Wei^\*^, Li Ma. [Observation-level Evaluation of Generative Models via the Relative
 Density Ratio](https://arxiv.org/abs/2510.25507). Submitted.
 
 2025
-: Lin Zhou, Qianyun Wang, Yun Wei^†^, Jingjing Wang. [Large Deviations for Sequential Tests of Statistical Sequence Matching](https://arxiv.org/abs/2506.03976). Submitted.
+: Lin Zhou, Qianyun Wang, Yun Wei^†^, Jingjing Wang. [Large Deviations for Sequential Tests of Statistical Sequence Matching](https://arxiv.org/abs/2506.03976). Under major revision at IEEE TIT.
 
 2023
 : Yun Wei, Sayan Mukherjee, XuanLong Nguyen. [Minimum Phi-distance estimators for finite mixing measures](https://arxiv.org/abs/2304.10052). Submitted.
