@@ -46,7 +46,7 @@ First position after graduation: postdoctoral researcher at the University of Mi
 
 :::: {.team-profile}
 ::: {.team-profile-bio}
-### Renzhi Liang
+### [Renzhi Liang]{.fw-normal}
 
 Master's, University of Bonn. Worked with me from August 2025 to April 2026.
 :::
