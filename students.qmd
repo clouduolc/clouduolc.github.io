@@ -35,6 +35,8 @@ PhD student, Data Science and Statistics, UT Dallas. Working with me since Jan 2
 ## Alumni
 
 :::: {.team-profile}
+![](files/student_photos/yilei.JPG){.team-portrait fig-alt="Portrait of Yilei Zhang" width=800 height=800}
+
 ::: {.team-profile-bio}
 ### [Yilei Zhang](https://lsa.umich.edu/stats/people/phd-students/yileizh.html)
 
