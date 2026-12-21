@@ -64,6 +64,7 @@ SAMSI and Duke University
 
 ## News
 
+- **April 2027.** (upcoming) I will give a talk at COTS 2027 at SMU.
 - **Dec 2026.** An updated version of "Distributional Evaluation of Generative Models via Relative Density Ratio"
 is available online. It is now with a new title: [Observation-level Evaluation of Generative Models via the Relative
 Density Ratio](https://arxiv.org/abs/2510.25507)
