@@ -13,6 +13,8 @@ I welcome students interested in statistics, optimization, machine learning, and
 ## PhD students
 
 :::: {.team-profile}
+![](files/student_photos/Hyeonduk.png){.team-portrait fig-alt="Portrait of Hyeonduk Sim" width=800 height=800}
+
 ::: {.team-profile-bio}
 ### [Hyeonduk Sim](https://math.utdallas.edu/grad_students/sim-hyeonduk/)
 
