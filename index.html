@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294c318918178e6644cc5b7826cf49fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e352efe81a5c1f9fb6ec1d5c456e50cb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -163,7 +163,7 @@ gtag('config', 'G-TVK6GZXDQL', { 'anonymize_ip': true});
 <p>I received my PhD in Applied and Interdisciplinary Mathematics from the University of Michigan, advised by <a href="https://hero.engin.umich.edu/">Alfred Hero</a> and <a href="http://dept.stat.lsa.umich.edu/~xuanlong/">XuanLong Nguyen</a>. I received my BS in Computational Mathematics from Nankai University.</p>
 </section>
 <div class="profile-side">
-<p><img src="files/photo/yun-wei.jpg" alt="Yun Wei" class="homepage-photo"></p>
+<p><img id="yun-photo" src="files/photo/web/1.jpg" alt="Yun Wei" class="homepage-photo"></p>
 <p><strong>Email:</strong> <a href="mailto:yun.wei@utdallas.edu">yun.wei@utdallas.edu</a> (work)<br>
 <a href="mailto:cloudwei@umich.edu">cloudwei@umich.edu</a> (permanent)</p>
 </div>
@@ -221,6 +221,13 @@ SAMSI and Duke University</p>
 </section>
 
 </main> <!-- /main -->
+<script>
+(() => {
+  const photo = document.getElementById("yun-photo");
+  const number = 1 + Math.floor(Math.random() * 4);
+  photo.src = new URL(number + ".jpg", photo.src).href;
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

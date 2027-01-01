@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294c318918178e6644cc5b7826cf49fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e352efe81a5c1f9fb6ec1d5c456e50cb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -160,7 +160,14 @@ gtag('config', 'G-TVK6GZXDQL', { 'anonymize_ip': true});
 </header>
 
 
+<div class="team-profile">
+<p><img src="files/photo/web/1.jpg" id="yun-photo" class="team-portrait" alt="Portrait of Yun Wei" width="800" height="800"></p>
+<section id="yun-wei" class="level2 team-profile-bio">
+<h2 class="anchored" data-anchor-id="yun-wei"><a href="./index.html">Yun Wei</a></h2>
+<p>Assistant Professor, Department of Mathematical Sciences, UT Dallas.</p>
 <p>I welcome students interested in statistics, optimization, machine learning, and their mathematical foundations.</p>
+</section>
+</div>
 <section id="phd-students" class="level2">
 <h2 class="anchored" data-anchor-id="phd-students">PhD students</h2>
 <div class="team-profile">
@@ -208,6 +215,13 @@ gtag('config', 'G-TVK6GZXDQL', { 'anonymize_ip': true});
 </section>
 
 </main> <!-- /main -->
+<script>
+(() => {
+  const photo = document.getElementById("yun-photo");
+  const number = 1 + Math.floor(Math.random() * 4);
+  photo.src = new URL(number + ".jpg", photo.src).href;
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
