@@ -1,5 +1,5 @@
 ---
-title: "Students"
+title: "Our Team"
 include-after-body: _profile-photo.html
 header-includes: |
   <style>
