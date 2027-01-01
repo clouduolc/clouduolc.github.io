@@ -15,7 +15,7 @@ header-includes: |
 ![](files/photo/web/1.jpg){#yun-photo .team-portrait fig-alt="Portrait of Yun Wei" width=800 height=800}
 
 ::: {.team-profile-bio}
-## [Yun Wei](index.qmd)
+### [Yun Wei](index.qmd)
 
 Assistant Professor, Department of Mathematical Sciences, UT Dallas.
 
