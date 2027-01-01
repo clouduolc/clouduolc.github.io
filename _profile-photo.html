@@ -1,0 +1,7 @@
+<script>
+(() => {
+  const photo = document.getElementById("yun-photo");
+  const number = 1 + Math.floor(Math.random() * 4);
+  photo.src = new URL(number + ".jpg", photo.src).href;
+})();
+</script>

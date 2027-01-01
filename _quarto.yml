@@ -1,5 +1,6 @@
 project:
   type: website
+  resources: ["files/photo/web/*.jpg"]
   output-dir: _site
 
 website:

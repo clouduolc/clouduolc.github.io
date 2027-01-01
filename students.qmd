@@ -1,5 +1,6 @@
 ---
 title: "Students"
+include-after-body: _profile-photo.html
 header-includes: |
   <style>
   #quarto-document-content #alumni {
@@ -8,7 +9,17 @@ header-includes: |
   </style>
 ---
 
+:::: {.team-profile}
+![](files/photo/web/1.jpg){#yun-photo .team-portrait fig-alt="Portrait of Yun Wei" width=800 height=800}
+
+::: {.team-profile-bio}
+## [Yun Wei](index.qmd)
+
+Assistant Professor, Department of Mathematical Sciences, UT Dallas.
+
 I welcome students interested in statistics, optimization, machine learning, and their mathematical foundations.
+:::
+::::
 
 ## PhD students
 

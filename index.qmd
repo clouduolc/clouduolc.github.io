@@ -1,5 +1,6 @@
 ---
 title: "Yun Wei"
+include-after-body: _profile-photo.html
 ---
 
 ::: {.profile-grid}
@@ -14,7 +15,7 @@ I received my PhD in Applied and Interdisciplinary Mathematics from the Universi
 :::
 
 ::: {.profile-side}
-<img src="files/photo/yun-wei.jpg" alt="Yun Wei" class="homepage-photo" />
+<img id="yun-photo" src="files/photo/web/1.jpg" alt="Yun Wei" class="homepage-photo" />
 
 **Email:** [yun.wei@utdallas.edu](mailto:yun.wei@utdallas.edu) (work)  
 [cloudwei@umich.edu](mailto:cloudwei@umich.edu) (permanent)
