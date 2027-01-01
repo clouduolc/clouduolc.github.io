@@ -1,5 +1,7 @@
 ---
 title: "Our Team"
+output-file: our-team.html
+aliases: ["/students.html"]
 include-after-body: _profile-photo.html
 header-includes: |
   <style>
